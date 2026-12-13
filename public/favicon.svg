@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#812990"/>
+      <stop offset="1" stop-color="#4a1866"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    <g id="penlight">
+      <rect x="-34" y="-155" width="68" height="310" rx="34"/>
+      <rect x="-22" y="-137" width="14" height="274" rx="7" fill="#ffffff" opacity="0.43"/>
+      <rect x="-21" y="149" width="42" height="116" rx="18" fill="#ffffff"/>
+    </g>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <g filter="url(#glow)" opacity="0.85">
+    <use href="#penlight" fill="#8fd0f2" transform="translate(192 208) rotate(-18)"/>
+    <use href="#penlight" fill="#40e0d0" transform="translate(320 208) rotate(18)"/>
+  </g>
+  <use href="#penlight" fill="#8fd0f2" transform="translate(192 208) rotate(-18)"/>
+  <use href="#penlight" fill="#40e0d0" transform="translate(320 208) rotate(18)"/>
+</svg>
